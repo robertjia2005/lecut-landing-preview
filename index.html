@@ -6,7 +6,7 @@
 <title>Home Additions, ADUs &amp; Remodels | LeCut Construction</title>
 <meta name="description" content="One team, one contract — from sketch to final inspection. Room additions, ADUs and whole-home remodels across San Jose and the Peninsula. Best of Houzz for Service 2022 &amp; 2025. CSLB #1080990.">
 <link rel="icon" href="assets/logo_icon_-120x120.png">
-<link rel="preload" as="image" href="assets/QisVl0La-800.webp" imagesrcset="assets/QisVl0La-800.webp 800w, assets/QisVl0La.webp 1600w" imagesizes="(max-width: 900px) 100vw, 50vw">
+<link rel="preload" as="image" href="assets/Belmont-Kitchen-480.webp" imagesrcset="assets/Belmont-Kitchen-480.webp 480w, assets/Belmont-Kitchen-Reno-San-Francisco3-890x660.webp 890w" imagesizes="(max-width: 900px) 100vw, 45vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,700&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
@@ -47,15 +47,17 @@
 
   /* hero */
   .hero { padding:56px 0 64px; background:linear-gradient(180deg, #fff 0%, var(--beige) 100%); }
-  .hero .grid { display:grid; grid-template-columns:1.2fr .8fr; gap:44px; align-items:center; }
+  .hero .grid { display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center; }
+  .hero figure { order:2; }
   .hero h1 { font-size:clamp(28px, 3.6vw, 44px); margin-bottom:16px; text-wrap:balance; }
-  .hero p.sub { font-size:19px; margin-bottom:24px; }
+  .hero p.sub { font-family:'Archivo', sans-serif; font-stretch:125%; font-weight:600; color:var(--ink); font-size:20px; line-height:1.3; margin-bottom:12px; }
+  .hero p.desc { font-size:18px; margin-bottom:24px; }
   .hero .ctas { display:flex; gap:12px; flex-wrap:wrap; }
   .trust { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:22px; font-size:15px; font-weight:600; color:var(--ink); list-style:none; }
   .trust li::before { content:"✓"; color:var(--orange); font-weight:800; margin-right:6px; }
   .hero figure { position:relative; }
   .hero figure img { width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:12px; }
-  .hero figcaption { font-size:13px; margin-top:6px; color:#6F6A64; }
+  .hero figcaption { font-size:14px; margin-top:8px; color:#5E5953; font-weight:500; }
 
   /* trust bar */
   .proofbar { padding:28px 0; border-bottom:1px solid var(--line); }
@@ -98,7 +100,7 @@
 
   /* offer + form */
   .offer { display:grid; grid-template-columns:1fr 440px; gap:44px; align-items:start; }
-  .offer ul { margin:14px 0 18px 20px; }
+  .offer ul, .offer ol { margin:14px 0 18px 22px; }
   .offer li { margin-bottom:6px; }
   .formbox { background:#fff; border:1px solid var(--line); border-radius:12px; padding:26px; box-shadow:0 8px 30px rgba(0,0,0,.06); }
   .formbox h3 { font-size:21px; margin-bottom:12px; }
@@ -141,14 +143,20 @@
 
   @media (max-width: 900px) {
     section { padding:52px 0; }
-    .hdr { height:64px; } .hdr img { height:38px; } .hdr .tel { display:none; } .hdr .btn { padding:10px 14px; font-size:14px; } .hdr .long { display:none; } .hdr .short { display:inline; }
-    .hero { padding:26px 0 40px; }
-    .hero .grid, .offer, .objs { grid-template-columns:1fr; gap:26px; }
-    .hero h1 { font-size:27px; margin-bottom:12px; }
-    .hero p.sub { font-size:17px; margin-bottom:18px; }
-    .hero .sub .more { display:none; }
-    .hero .ctas .btn { width:100%; }
-    .hero .ctas .btn-o { display:none; }
+    .hdr { height:64px; } .hdr img { height:38px; } .hdr .tel { display:none; } .hdr .btn { padding:10px 14px; font-size:14px; } .hdr .long { display:none; } .hdr .short { display:inline-block; }
+    .hero { padding:0 0 36px; }
+    .hero .wrap { padding:0; }
+    .hero .grid > div { padding:0 20px; }
+    .offer, .objs { grid-template-columns:1fr; gap:26px; }
+    .hero .grid { grid-template-columns:1fr; gap:14px; }
+    .hero figure { order:0; }
+    .hero figure img { border-radius:0; aspect-ratio:16/10; }
+    .hero figcaption { padding:0 20px; margin-top:6px; font-size:13px; }
+    .hero h1 { font-size:26px; margin-bottom:8px; }
+    .hero p.sub { font-size:16px; margin-bottom:16px; }
+    .hero p.desc { display:none; }
+    .hero .ctas { display:grid; grid-template-columns:1.6fr 1fr; gap:10px; }
+    .hero .ctas .btn, .hero .ctas .btn-o { padding:14px 8px; font-size:16px; text-align:center; }
     .trust { font-size:14px; gap:6px 14px; margin-top:16px; }
     .proofbar .row, .pains, .steps, .cards3, .quotes, .videos, .risk { grid-template-columns:1fr 1fr; }
     .bar { display:grid; }
@@ -169,7 +177,7 @@
     <img src="assets/LECUT_logo183.svg" alt="LeCut Construction" width="160" height="44">
     <div class="right">
       <a class="tel" href="tel:+14088163688" data-cta="header-call">(408) 816-3688</a>
-      <a class="btn" href="#consult" data-cta="header-consult"><span class="long">Book My Free Design Consult</span><span class="short">Free Consult</span></a>
+      <a class="btn long" href="#lead" data-cta="header-consult">Request a Consultation</a><a class="btn short" href="tel:+14088163688" data-cta="header-call-btn">Call Us</a>
     </div>
   </div>
 </header>
@@ -177,24 +185,24 @@
 <main>
 <section class="hero">
   <div class="wrap grid">
+    <figure>
+      <img src="assets/Belmont-Kitchen-480.webp" srcset="assets/Belmont-Kitchen-480.webp 480w, assets/Belmont-Kitchen-Reno-San-Francisco3-890x660.webp 890w" sizes="(max-width: 900px) 100vw, 45vw" width="890" height="660" alt="Finished LeCut kitchen remodel with a large island, pendant lights and open shelving" fetchpriority="high">
+      <figcaption>Kitchen remodel, Belmont <span class="todo">[TODO: confirm city &amp; project type]</span></figcaption>
+    </figure>
     <div>
-      <h1>One Team, One Contract — From Sketch to Final Inspection</h1>
-      <p class="sub">Room additions, ADUs and whole-home remodels across San Jose and the Peninsula<span class="more"> — Los Gatos, Saratoga, Los Altos, Palo Alto and beyond</span>. Designed, permitted and built by one licensed team, with fixed, itemized pricing and no surprises.</p>
+      <h1>Home Remodeling &amp; Additions in the Bay Area</h1>
+      <p class="sub">One Team, One Contract — From Sketch to Final Inspection</p>
+      <p class="desc">Room additions, ADUs and whole-home remodels across San Jose and the Peninsula, designed, permitted and built by one licensed team.</p>
       <div class="ctas">
-        <a class="btn" id="hero-cta" href="#consult" data-cta="hero-consult">Book My Free Design Consult</a>
-        <a class="btn-o" href="tel:+14088163688" data-cta="hero-call">Call (408) 816-3688</a>
+        <a class="btn" id="hero-cta" href="#lead" data-cta="hero-consult">Request a Consultation</a>
+        <a class="btn-o" href="tel:+14088163688" data-cta="hero-call">Call Us</a>
       </div>
-      <p class="micro">Free, no obligation · We’ll call you within <span class="todo">[TODO: response time]</span></p>
       <ul class="trust">
+        <li>Licensed CSLB #1080990</li>
         <li>Best of Houzz for Service 2022 &amp; 2025</li>
         <li>★ 5.0 on Google (47 reviews)</li>
-        <li>Licensed CSLB #1080990</li>
       </ul>
     </div>
-    <figure>
-      <img src="assets/QisVl0La-800.webp" srcset="assets/QisVl0La-800.webp 800w, assets/QisVl0La.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw" width="800" height="534" alt="A finished LeCut Construction remodel with an open kitchen and island" fetchpriority="high">
-      <figcaption><span class="todo">[TODO: replace with a finished LeCut room addition or ADU, family in frame]</span></figcaption>
-    </figure>
   </div>
 </section>
 
@@ -226,12 +234,12 @@
     <h2>The One-Team Method: one contract, one project manager, start to finish</h2>
     <p class="lead">Instead of hiring an architect, an engineer and a builder separately, you work with one licensed design-build team that owns the result.</p>
     <div class="steps">
-      <div class="step"><h3>Plan</h3><p>A free consultation at your home, then a 3D design so you see the finished space before anything is built.</p></div>
+      <div class="step"><h3>Plan</h3><p>A consultation and walkthrough of your home, then a 3D design so you see the finished space before anything is built.</p></div>
       <div class="step"><h3>Price</h3><p>A fixed, itemized quote — every material and labor cost listed before you sign.</p></div>
       <div class="step"><h3>Permit</h3><p>We prepare the drawings and structural calculations, submit to the city, answer plan-check comments and schedule every inspection.</p></div>
       <div class="step"><h3>Build</h3><p>One dedicated project manager from groundbreaking to final walkthrough, with regular updates so you never chase anyone.</p></div>
     </div>
-    <a class="btn" href="#consult" data-cta="method-consult">Book My Free Design Consult</a>
+    <a class="btn" href="#lead" data-cta="method-consult">Request a Consultation</a>
   </div>
 </section>
 
@@ -259,7 +267,7 @@
       <a class="video" href="https://lecut.co/reviews/" data-cta="video-bob"><img src="assets/v3b.webp" alt="Video testimonial from Bob, Morgan Hill" width="617" height="345" loading="lazy"><span>Bob · Morgan Hill</span></a>
       <a class="video" href="https://lecut.co/reviews/" data-cta="video-ari"><img src="assets/ARI_V7.webp" alt="Video testimonial from Ari, Foster City" width="617" height="345" loading="lazy"><span>Ari · Foster City</span></a>
     </div>
-    <div class="proof-cta"><a class="btn" href="#consult" data-cta="proof-consult">Book My Free Design Consult</a><span class="micro" style="margin:0">Best of Houzz for Service 2022 &amp; 2025 · ★ 5.0 on Google</span></div>
+    <div class="proof-cta"><a class="btn" href="#lead" data-cta="proof-consult">Request a Consultation</a><span class="micro" style="margin:0">Best of Houzz for Service 2022 &amp; 2025 · ★ 5.0 on Google</span></div>
   </div>
 </section>
 
@@ -280,22 +288,24 @@
 <section id="consult">
   <div class="wrap offer">
     <div>
-      <h2>Your free design consultation</h2>
-      <ul>
-        <li>A walkthrough of your home with a LeCut project lead</li>
-        <li>Layout options for your addition, ADU or remodel, with the pros and cons of each</li>
-        <li>A written summary and a realistic preliminary estimate</li>
-        <li>A clear next step: 3D design and a fixed, itemized quote</li>
-      </ul>
-      <p><b>How payment works:</b> payments follow project milestones — no large upfront deposit. <span class="todo">[TODO: exact deposit wording]</span></p>
-      <p style="margin-top:10px"><b>Plan ahead:</b> San José plan review commonly takes weeks. If you have a move-in date or the holidays in mind, start the design early. <span class="todo">[TODO: typical lead time]</span></p>
+      <h2>What happens when you request a consultation</h2>
+      <ol>
+        <li>We call to talk through your project and confirm we serve your area.</li>
+        <li>If it’s a fit, we schedule a walkthrough of your home with a LeCut project lead.</li>
+        <li>You get layout options, a written summary and a realistic preliminary estimate.</li>
+        <li>Next step: a 3D design and a fixed, itemized quote.</li>
+      </ol>
+      <p><b>Before you submit:</b> <span class="todo">[TODO: walkthrough fee, if any, and minimum project size]</span></p>
+      <p style="margin-top:10px"><b>How payment works:</b> payments follow project milestones — no large upfront deposit. <span class="todo">[TODO: exact deposit wording]</span></p>
     </div>
     <form class="formbox" id="lead" novalidate>
-      <h3>Book your free design consult</h3>
+      <h3>Request a consultation</h3>
       <label for="f-name">Name</label>
       <input id="f-name" name="name" autocomplete="name" required>
-      <label for="f-phone">Phone</label>
-      <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+      <label for="f-zip">ZIP code</label>
+      <input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" required>
+      <label for="f-contact">Phone or email</label>
+      <input id="f-contact" name="contact" autocomplete="tel" required>
       <label for="f-type">Project type</label>
       <select id="f-type" name="project_type" required>
         <option value="">Choose one</option>
@@ -305,10 +315,10 @@
         <option>Kitchen or bathroom</option>
         <option>Other</option>
       </select>
-      <label for="f-msg">Anything we should know? <small>(optional)</small></label>
-      <textarea id="f-msg" name="message"></textarea>
-      <button class="btn" type="submit" data-cta="form-submit">Book My Free Design Consult</button>
-      <p class="micro">We’ll call you within <span class="todo">[TODO]</span> to set a time. No obligation, no spam.</p>
+      <label for="f-msg">Brief project description</label>
+      <textarea id="f-msg" name="message" required placeholder="e.g. Ground-floor bedroom and bath for my mom"></textarea>
+      <button class="btn" type="submit" data-cta="form-submit">Request a Consultation</button>
+      <p class="micro">We’ll call (or email) to talk through your project, confirm we serve your area, and schedule a walkthrough if it’s a fit. <span class="todo">[TODO: confirm this matches your process]</span></p>
       <div class="done" id="done" role="status">Thanks! This is a preview page, so the form is not connected yet.</div>
     </form>
   </div>
@@ -328,8 +338,8 @@
 <section class="final center">
   <div class="wrap">
     <h2>Ready to add the room your family needs?</h2>
-    <p class="lead">Start with a free design consultation. One team, one contract — from sketch to final inspection.</p>
-    <p style="margin-top:22px"><a class="btn" href="#consult" data-cta="final-consult">Book My Free Design Consult</a> &nbsp; <a class="btn-o" href="tel:+14088163688" data-cta="final-call">Call (408) 816-3688</a></p>
+    <p class="lead">Start with a consultation. One team, one contract — from sketch to final inspection.</p>
+    <p style="margin-top:22px"><a class="btn" href="#lead" data-cta="final-consult">Request a Consultation</a> &nbsp; <a class="btn-o" href="tel:+14088163688" data-cta="final-call">Call Us · (408) 816-3688</a></p>
     <p class="micro">Serving San Jose, Los Gatos, Saratoga, Monte Sereno, Los Altos, Los Altos Hills, Palo Alto, Menlo Park, Atherton, Woodside and Portola Valley</p>
   </div>
 </section>
@@ -358,8 +368,8 @@
 </footer>
 
 <nav class="bar" id="bar" aria-label="Quick contact">
-  <a class="c" href="tel:+14088163688" data-cta="sticky-call">Call</a>
-  <a class="b" href="#consult" data-cta="sticky-consult">Book Free Consult</a>
+  <a class="c" href="tel:+14088163688" data-cta="sticky-call">Call Us</a>
+  <a class="b" href="#lead" data-cta="sticky-consult">Request a Consultation</a>
 </nav>
 
 <script>
@@ -371,7 +381,7 @@
   });
   const bar = document.getElementById('bar');
   const hero = document.getElementById('hero-cta');
-  const form = document.getElementById('consult');
+  const form = document.getElementById('lead');
   let heroGone = false, formOn = false;
   const sync = () => bar.classList.toggle('show', heroGone && !formOn);
   new IntersectionObserver(([en]) => { heroGone = !en.isIntersecting; sync(); }).observe(hero);
@@ -380,7 +390,7 @@
   lead.addEventListener('submit', (e) => {
     e.preventDefault();
     if (!lead.reportValidity()) return;
-    window.dataLayer.push({ event: 'form_submit_success', project_type: lead.project_type.value });
+    window.dataLayer.push({ event: 'form_submit_success', project_type: lead.project_type.value, zip: lead.zip.value });
     document.getElementById('done').style.display = 'block';
   });
 }
