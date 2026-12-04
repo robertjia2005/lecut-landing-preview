@@ -130,8 +130,29 @@
   details[open] summary::after { content:"–"; }
   details p { padding:0 18px 16px; }
 
-  footer { padding:34px 0 100px; font-size:14px; color:#6F6A64; border-top:1px solid var(--line); }
-  footer .wrap { display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:space-between; }
+  .site-foot { background:#E4DCD0; color:#6F6D6D; font-size:16px; line-height:1.6; }
+  .site-foot a { text-decoration:none; color:inherit; }
+  .site-foot .wrap { max-width:1440px; }
+  .site-foot .foot { display:grid; grid-template-columns:1.35fr 1fr 1.05fr; gap:40px; padding-top:64px; padding-bottom:56px; }
+  .site-foot h3 { font-size:24px; margin-bottom:20px; }
+  .site-foot .about img { height:52px; width:auto; margin-bottom:14px; }
+  .site-foot .about h3 { font-size:24px; margin-bottom:14px; }
+  .site-foot .about p { margin-bottom:22px; max-width:440px; }
+  .site-foot .maps { display:flex; gap:10px; align-items:center; margin-bottom:18px; }
+  .site-foot .ln { width:20px; height:20px; flex:none; fill:none; stroke:#6F6D6D; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
+  .site-foot .social { display:flex; gap:7px; flex-wrap:wrap; }
+  .site-foot .social a, .site-foot .social span { width:36px; height:36px; border:1px solid #262320; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+  .site-foot .social svg { width:17px; height:17px; fill:#262320; }
+  .site-foot ul { list-style:none; }
+  .site-foot .links { display:grid; grid-template-columns:1fr 1fr; gap:14px 20px; max-width:360px; }
+  .site-foot .links a:hover, .site-foot .ci a:hover { color:var(--ink); }
+  .site-foot .ci li { display:flex; gap:12px; margin-bottom:14px; }
+  .site-foot .ci .ln { margin-top:3px; }
+  .site-foot .copy { background:#000; color:#fff; font-size:15px; padding:18px 0 22px; }
+  .site-foot .copy .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; }
+  .site-foot .copy i { font-style:normal; margin:0 10px; opacity:.7; font-size:12px; }
+  .totop { position:fixed; right:28px; bottom:28px; z-index:25; width:48px; height:48px; background:#000; display:flex; align-items:center; justify-content:center; }
+  .totop svg { width:22px; height:22px; fill:none; stroke:#fff; stroke-width:2; }
 
   /* mobile sticky bar */
   .bar { position:fixed; left:0; right:0; bottom:0; z-index:30; display:none; grid-template-columns:1fr 1.7fr; box-shadow:0 -4px 16px rgba(0,0,0,.12); transform:translateY(110%); transition:transform .25s ease; }
@@ -160,6 +181,10 @@
     .trust { font-size:14px; gap:6px 14px; margin-top:16px; }
     .proofbar .row, .pains, .steps, .cards3, .quotes, .videos, .risk { grid-template-columns:1fr 1fr; }
     .bar { display:grid; }
+    .site-foot .foot { grid-template-columns:1fr; gap:34px; padding-top:48px; padding-bottom:40px; }
+    .site-foot .copy { padding-bottom:84px; text-align:center; }
+    .site-foot .copy .wrap { flex-direction:column; align-items:center; }
+    .totop { display:none; }
   }
   @media (max-width: 600px) {
     .proofbar .row { grid-template-columns:1fr 1fr; }
@@ -359,13 +384,46 @@
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>LeCut Construction · 1762 Technology Dr #204, San Jose, CA 95110</span>
-    <span><a href="tel:+14088163688">(408) 816-3688</a> · office@lecut.co · CSLB #1080990</span>
-    <span><a href="https://lecut.co/privacy-policy/">Privacy Policy</a> · <a href="https://lecut.co/terms-and-conditions/">Terms</a></span>
+<footer class="site-foot">
+  <div class="wrap foot">
+    <div class="about">
+      <a href="https://lecut.co" aria-label="LeCut Construction home"><img src="assets/LECUT_logo183.svg" alt="LeCut Construction" width="180" height="50"></a>
+      <h3>LeCut Construction</h3>
+      <p>We specialize in high-end home additions, whole-house remodels, kitchen transformations, and accessory dwelling units (ADUs) tailored to Santa Clara County homeowners</p>
+      <a class="maps" href="https://www.google.com/maps?cid=1050792825879222853"><svg viewBox="0 0 24 24" class="ln"><path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg>View Us On Google Maps</a>
+      <div class="social">
+        <a href="https://www.facebook.com/lecutco/?locale=en_GB/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h2.5V4.5H14c-2.2 0-3.5 1.5-3.5 3.6V10H8v3.5h2.5V21H14v-7.5h2.4l.6-3.5h-3V8.4c0-.3.2-.4.5-.4z"/></svg></a>
+        <a href="https://www.tiktok.com/@lecutconstruction/" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M15.5 3c.3 2.2 1.6 3.6 3.8 3.8v3.1c-1.4.1-2.6-.3-3.8-1v5.8c0 3.6-3.4 5.9-6.6 4.8-3.3-1.1-4.2-5.4-1.7-7.7 1-.9 2.4-1.3 3.8-1.1v3.2c-1.3-.4-2.6.5-2.6 1.8 0 1.6 1.9 2.4 3.1 1.4.5-.4.7-1 .7-1.6V3z"/></svg></a>
+        <a href="https://www.yelp.com/biz/lecut-construction-san-jose/" aria-label="Yelp"><svg viewBox="0 0 24 24"><path d="M11 3.2c0-.8-.7-1.3-1.4-1L5.5 3.6c-.7.3-.9 1.1-.4 1.7l4.2 6.3c.6.9 1.7.4 1.7-.5zm1.6 10.6 4.6 1.4c.8.2 1.4-.5 1.2-1.2l-.8-3.4c-.2-.7-1-1-1.6-.6l-3.8 2c-.8.4-.5 1.6.4 1.8zm-1.4 1.8-3.2 3.6c-.5.6-.2 1.5.5 1.7l3.3 1c.7.2 1.4-.3 1.4-1.1l-.1-4.7c0-.9-1.2-1.3-1.9-.5zm-1.6-2.4-4.6-1.3c-.8-.2-1.5.5-1.3 1.3l.6 3.3c.2.8 1.1 1.1 1.7.6l3.9-2.1c.8-.4.6-1.6-.3-1.8zm5.4 3.1-2.8-.5c-.9-.1-1.4 1-.8 1.6l2.2 2.6c.5.6 1.5.4 1.7-.4l.6-2.5c.1-.4-.3-.8-.9-.8z"/></svg></a>
+        <a href="https://www.linkedin.com/company/lecut-construction/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M5 9h3v11H5zM6.5 4a1.7 1.7 0 1 1 0 3.4 1.7 1.7 0 0 1 0-3.4zM10 9h2.9v1.5c.4-.8 1.5-1.7 3.1-1.7 3.3 0 3.9 2.1 3.9 4.9V20h-3v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H10z"/></svg></a>
+        <span aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.7 3h3l-6.6 7.6L22 21h-6.1l-4.8-6.3L5.6 21h-3l7.1-8.1L2.3 3h6.2l4.4 5.8zm-1 16.2h1.7L7.4 4.7H5.6z"/></svg></span>
+        <a href="https://www.pinterest.com/lecutco/" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12.3 2C6.8 2 4 5.9 4 9.2c0 2 .8 3.8 2.4 4.4.3.1.5 0 .6-.3l.2-.9c.1-.3 0-.4-.2-.7-.5-.6-.8-1.3-.8-2.4 0-3.1 2.3-5.8 6-5.8 3.3 0 5.1 2 5.1 4.7 0 3.5-1.6 6.5-3.9 6.5-1.3 0-2.2-1-1.9-2.3.4-1.5 1.1-3.2 1.1-4.3 0-1-.5-1.8-1.6-1.8-1.3 0-2.3 1.3-2.3 3.1 0 1.1.4 1.9.4 1.9l-1.5 6.5c-.4 1.9-.1 4.3 0 4.5 0 .1.2.2.3.1.1-.1 1.5-1.9 2-3.6l.8-3c.4.7 1.5 1.4 2.7 1.4 3.6 0 6-3.3 6-7.6C19.8 5.1 16.9 2 12.3 2z"/></svg></a>
+        <a href="https://www.instagram.com/lecut.construction/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.4a4.6 4.6 0 1 0 0 9.2 4.6 4.6 0 0 0 0-9.2zm0 7.6a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm5.9-7.8a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM21 8.2c-.1-1.5-.4-2.8-1.5-3.8S17.3 3 15.8 3h-7.6c-1.5 0-2.8.4-3.8 1.4S3 6.7 3 8.2v7.6c0 1.5.4 2.8 1.4 3.8s2.3 1.4 3.8 1.4h7.6c1.5 0 2.8-.4 3.8-1.4s1.4-2.3 1.4-3.8V8.2zm-2 9.4a3 3 0 0 1-1.7 1.7c-1.2.5-4 .4-5.3.4s-4.1.1-5.3-.4a3 3 0 0 1-1.7-1.7c-.5-1.2-.4-4-.4-5.3s-.1-4.1.4-5.3A3 3 0 0 1 6.7 5.3C7.9 4.8 10.7 4.9 12 4.9s4.1-.1 5.3.4A3 3 0 0 1 19 7c.5 1.2.4 4 .4 5.3s.1 4.1-.4 5.3z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h3>Useful Links</h3>
+      <ul class="links">
+        <li><a href="https://lecut.co/">Home</a></li><li><a href="https://lecut.co/about-us/">About us</a></li>
+        <li><a href="https://lecut.co/our-services/">Services</a></li><li><a href="https://lecut.co/service-areas/">Service Areas</a></li>
+        <li><a href="https://lecut.co/our-portfolio/">Portfolio</a></li><li><a href="https://lecut.co/reviews/">Reviews</a></li>
+        <li><a href="https://lecut.co/faq-lecut-construction-san-jose/">FAQs</a></li><li><a href="https://lecut.co/contacts/">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact Us</h3>
+      <ul class="ci">
+        <li><svg viewBox="0 0 24 24" class="ln"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+14088163688" data-cta="footer-call">(408) 816-3688</a></li>
+        <li><svg viewBox="0 0 24 24" class="ln"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:office@lecut.co">office@lecut.co</a></li>
+        <li><svg viewBox="0 0 24 24" class="ln"><path d="M12 21s-6-5.6-6-11a6 6 0 1 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg><a href="https://maps.app.goo.gl/2eLCtDniastDJfzS9">1762 Technology Dr #204, San Jose, CA 95110</a></li>
+        <li><svg viewBox="0 0 24 24" class="ln"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h10M7 14h6"/></svg><span>Licence #1080990</span></li>
+        <li><svg viewBox="0 0 24 24" class="ln"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Sun–Thu 8:00AM – 5:30 PM<br>Fri 8:00 AM – 3:00 PM<br>Sat Closed</span></li>
+      </ul>
+    </div>
   </div>
+  <div class="copy"><div class="wrap"><span>© Copyright 2026 | LeCut Construction | All Rights Reserved.</span><span><a href="https://lecut.co/terms-and-conditions/">Terms &amp; Conditions</a><i>|</i><a href="https://lecut.co/privacy-policy/">Privacy Policy</a><i>|</i><a href="https://lsitelinx.us">SEO by Sitelinx</a></span></div></div>
 </footer>
+<a class="totop" href="#" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 5v15M5 12l7-7 7 7"/></svg></a>
 
 <nav class="bar" id="bar" aria-label="Quick contact">
   <a class="c" href="tel:+14088163688" data-cta="sticky-call">Call Us</a>
